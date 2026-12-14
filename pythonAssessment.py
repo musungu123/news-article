@@ -18,9 +18,12 @@ def count_specific_word(text, search_word):
     target = search_word.lower()
 
     count = 0
-    for word in words:
+    index = 0
+    while index < len(words):
+        word = words[index]
         if word == target:
             count += 1
+        index += 1
 
     return count
 
